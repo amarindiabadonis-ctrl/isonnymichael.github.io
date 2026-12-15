@@ -91,4 +91,6 @@ The site rebuilds daily at midnight UTC to refresh GitHub stats.
 | `npm run build` | Production build |
 | `npm run fetch-data` | Fetch GitHub data locally (requires `.env.local`) |
 | `npm run preview` | Preview production build locally |
-| `npm run lint` | Run ESLint |
+| `npm run lint` | Run ESLi
+
+Belajar Collaboration dengan Git Source Control
